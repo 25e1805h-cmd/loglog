@@ -27,7 +27,7 @@ use_study = st.sidebar.selectbox('勉強時間トラッカーモード', ['OFF',
 use_fortune = st.sidebar.selectbox('今日のラッキーカラー占い', ['OFF', 'ON'])
 
 st.sidebar.write('---')
-st.sidebar.title('AIコメント設定')
+st.sidebar.title('コメント設定')
 use_ai = st.sidebar.selectbox('コメントをもらう', ['ON', 'OFF'])
 api_key = 'AQ.Ab8RN6JXRRH6Q6JoOg8Szsofa2dG9ESyi_mfg4oMOOABuiPd8w'
 if use_ai == 'ON':
