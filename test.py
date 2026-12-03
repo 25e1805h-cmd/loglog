@@ -52,7 +52,7 @@ if use_oshi == 'ON':
         st.sidebar.write('リセットしました！')
 
 if use_oshi == 'ON':
-    st.write('推し活イベント一覧')
+    st.write('イベント一覧')
     if len(oshi_df) > 0:
         st.table(oshi_df)
     else:
